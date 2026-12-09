@@ -11,7 +11,7 @@
       "version": "20200725"
     },
     "google-chrome": {
-      "version": "158.0.8127.107"
+      "version": "159.0.8154.58"
     },
     "google-chrome-beta": {
       "version": "160.0.8195.7"
