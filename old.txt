@@ -14,7 +14,7 @@
       "version": "159.0.8154.58"
     },
     "google-chrome-beta": {
-      "version": "160.0.8195.7"
+      "version": "160.0.8195.19"
     },
     "google-chrome-dev": {
       "version": "161.0.8198.0"
