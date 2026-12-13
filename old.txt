@@ -17,7 +17,7 @@
       "version": "160.0.8195.19"
     },
     "google-chrome-dev": {
-      "version": "161.0.8198.0"
+      "version": "161.0.8212.0"
     },
     "kopia": {
       "version": "0.23.1",
